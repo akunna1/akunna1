@@ -1,6 +1,6 @@
 ## Hi, I'm Akunna. 👋 And I like to code & create maps.
 
-### Geospatial Developer based in North Carolina
+### GovTech Professional based in North Carolina
 
 #### Tech Stack 💻
 
@@ -33,7 +33,7 @@ What I like 💗
 
 #### What I Do
 
-I’m a developer passionate about integrating GIS and data science into web and mobile apps. I build full-stack applications focused on performance, scalability, and innovative solutions, including mental well-being, educational, and community building projects. My GIS work features interactive maps, spatial analysis, and location-based services. I'm always eager to learn, and I embrace new challenges.
+I'm a technology professional with interests in GIS, data science, software development, and the practical application of technology. I build web and mobile applications, with projects spanning mental well-being, education, and community engagement. My work also includes interactive mapping, spatial analysis, and location-based services. I'm particularly interested in how technology can support government operations, public safety, and digital investigations. I enjoy exploring new ideas, learning new technologies, and taking on projects that challenge me to grow.
 
 👉🏽 I’m good at figuring things out! Finding patterns and paying attention to details are my strong suits.
 
