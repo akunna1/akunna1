@@ -1,4 +1,4 @@
-## Hi, I'm Akunna. 👋 And I like to code & create maps.
+## Hi, I'm Akunna. 👋 I'm a computer nerd.
 
 ### GovTech Professional based in North Carolina
 
