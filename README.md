@@ -33,7 +33,7 @@ What I like 💗
 
 #### What I Do
 
-I'm a technology professional with interests in GIS, data science, software development, and the practical application of technology. I build web and mobile applications, with projects spanning mental well-being, education, and community engagement. My work also includes interactive mapping, spatial analysis, and location-based services. I'm particularly interested in how technology can support government operations, public safety, and digital investigations. I enjoy exploring new ideas, learning new technologies, and taking on projects that challenge me to grow.
+I'm a technology professional with interests in GIS, data science, software development, and public-sector technology. I build web and mobile applications, develop interactive maps, and work with spatial data to create practical solutions. My interests also include government technology, public safety, cybersecurity, and digital investigations. I'm always learning, exploring new technologies, and taking on projects that challenge me.
 
 👉🏽 I’m good at figuring things out! Finding patterns and paying attention to details are my strong suits.
 
